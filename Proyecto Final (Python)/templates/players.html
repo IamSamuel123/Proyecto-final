@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+
+{% block title %}Explorar jugadores - FutbolApp{% endblock %}
+
+{% block content %}
+  <h2>Resultados de búsqueda</h2>
+  {% if q %}
+    <p>Buscando: <strong>{{ q }}</strong></p>
+  {% endif %}
+
+  {% if players %}
+    <ul class="players-list">
+      {% for p in players %}
+        <li>
+          <img src="{{ p.strThumb or url_for('static', filename='img/default-player.png') }}" alt="{{ p.strPlayer }}" class="thumb">
+          <div>
+            <a href="{{ url_for('player_detail', api_id=p.idPlayer) }}"><strong>{{ p.strPlayer }}</strong></a>
+            <p>{{ p.strNationality }} — {{ p.strPosition or '' }}</p>
+          </div>
+        </li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p>No se encontraron resultados.</p>
+  {% endif %}
+
+{% endblock %}

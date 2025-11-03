@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+
+{% block title %}Perfil - FutbolApp{% endblock %}
+
+{% block content %}
+  <h2>Perfil de {{ current_user.username }}</h2>
+  <p>Email: {{ current_user.email }}</p>
+  <p>Aquí podrás guardar jugadores favoritos (funcionalidad próxima).</p>
+{% endblock %}

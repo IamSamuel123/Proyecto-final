@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ player.strPlayer }} — FutbolApp{% endblock %}
+
+{% block content %}
+  {% if player %}
+    <div class="player-detail">
+      <img src="{{ player.strThumb or url_for('static', filename='img/default-player.png') }}" alt="{{ player.strPlayer }}">
+      <h2>{{ player.strPlayer }}</h2>
+      <p>Equipo: {{ player.strTeam }}</p>
+      <p>Posición: {{ player.strPosition }}</p>
+      <p>Nacionalidad: {{ player.strNationality }}</p>
+      <p>Descripción breve:</p>
+      <p>{{ player.strDescriptionEN or 'No hay descripción disponible.' }}</p>
+    </div>
+  {% else %}
+    <p>Jugador no encontrado.</p>
+  {% endif %}
+{% endblock %}

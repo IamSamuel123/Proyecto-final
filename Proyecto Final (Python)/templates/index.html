@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+
+{% block title %}Inicio - FutbolApp{% endblock %}
+
+{% block content %}
+  <section class="hero">
+    <h2>Conoce más sobre tus jugadores favoritos</h2>
+    <p>Busca jugadores, consulta estadísticas y crea un perfil.</p>
+    <form action="{{ url_for('players') }}" method="get" class="search-form">
+      <input type="text" name="q" placeholder="Buscar jugador por nombre" aria-label="Buscar jugador">
+      <button type="submit">Buscar</button>
+    </form>
+  </section>
+
+  <section>
+    <h3>Cómo empezar</h3>
+    <ol>
+      <li>Regístrate o inicia sesión.</li>
+      <li>Busca jugadores en el explorador.</li>
+      <li>Guarda favoritos en tu perfil (próximamente).</li>
+    </ol>
+  </section>
+
+{% endblock %}

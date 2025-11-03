@@ -1,0 +1,25 @@
+:root{
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --accent:#0066cc;
+  --muted:#666;
+}
+*{box-sizing:border-box}
+body{font-family:Inter, Arial, sans-serif;background:var(--bg);color:#111;margin:0}
+.container{max-width:900px;margin:0 auto;padding:1rem}
+.site-header{background:var(--card);border-bottom:1px solid #e6e6e6}
+.site-header .container{display:flex;align-items:center;justify-content:space-between}
+.brand a{text-decoration:none;color:var(--accent)}
+nav a{margin-left:1rem;color:var(--muted);text-decoration:none}
+.hero{padding:2rem 0}
+.search-form{display:flex;gap:.5rem}
+.search-form input{flex:1;padding:.5rem;border:1px solid #ddd;border-radius:6px}
+.search-form button{background:var(--accent);color:#fff;border:none;padding:.5rem 1rem;border-radius:6px}
+.auth-form{display:grid;gap:.6rem;max-width:400px}
+.auth-form input{padding:.5rem;border:1px solid #ddd;border-radius:6px}
+.players-list{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.players-list li{background:var(--card);padding:1rem;border-radius:8px;display:flex;gap:.8rem;align-items:center}
+.players-list img.thumb{width:64px;height:64px;border-radius:6px;object-fit:cover}
+.player-detail img{max-width:180px;border-radius:8px}
+.flashes{list-style:none;padding:0;margin:0 0 1rem 0}
+.flashes li{background:#fffbdd;border:1px solid #ffe7a3;padding:.5rem;border-radius:6px}
